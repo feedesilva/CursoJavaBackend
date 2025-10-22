@@ -1,0 +1,1 @@
+Para la realización de esta preentrega se utiliza el script brindado por la profesora del curso. A lo largo del resto de la cursada iré incorporando código propio que por motivos de falta de disponibilidad no pude acercar a esta preentrega.
